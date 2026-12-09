@@ -52,7 +52,7 @@ Modelos atualizados:
 
 ## Após a execução
 
-Reinicie o OpenCode (ou abra uma nova sessão) para que a configuração seja recarregada.
+No OpenCode V2, a configuração é recarregada a quente; normalmente não é preciso reiniciar. Se não refletir, use `/reload` ou reabra a sessão.
 
 Para conferir o resultado:
 

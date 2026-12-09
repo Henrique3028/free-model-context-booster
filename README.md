@@ -20,7 +20,7 @@ bash ~/.config/opencode/skills/free-model-context-booster/scripts/boost-free-mod
 
 Requisito: [`jq`](https://stedolan.github.io/jq/).
 
-O script cria um backup do `opencode.json` antes de alterar, valida o JSON e é seguro para rodar várias vezes. Depois da execução, reinicie o OpenCode.
+O script cria um backup do `opencode.json` antes de alterar, valida o JSON e é seguro para rodar várias vezes. No OpenCode V2 a configuração é recarregada a quente; se necessário, use `/reload`.
 
 ## Modelos atualizados
 

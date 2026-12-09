@@ -114,4 +114,4 @@ else
   info "Backup salvo em: $BACKUP_FILE"
 fi
 
-info "Reinicie o OpenCode (ou abra uma nova sessão) para carregar a nova configuração."
+info "Configuração aplicada. O OpenCode recarrega sozinho; use /reload se precisar."
